@@ -6,7 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.Bean;
 
 import com.example.demo.model.UserRole;
-import com.example.demo.repository.User;
+import com.example.demo.repository.UserRepository;
 
 @SpringBootApplication
 public class DemoApplication {
@@ -16,7 +16,7 @@ public class DemoApplication {
 	}
 
 	@Bean
-CommandLineRunner seedUsers(User repo) {
+	CommandLineRunner seedUsers(UserRepository repo) {
     return args -> {
 
         if (repo.findByMobile("999999999").isEmpty()) {

@@ -1,0 +1,14 @@
+# Backend
+backend/target/
+backend/.mvn/
+backend/mvnw.cmd
+backend/mvnw
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
